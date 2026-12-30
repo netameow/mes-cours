@@ -10,7 +10,7 @@
 
 1. **Fondements de l'économie** : 2 h 30 de CM (CM1 + CM2 : couverts par les sous-pages ci-dessous)
 2. **Écoconception des services numériques** : 1 h 30 de CM (support non fourni pour l'instant)
-3. **Enjeux économiques des données** : 1 h de CM (support non fourni, mais le TD3 sur le Data Act et le DSA y est lié)
+3. **Enjeux économiques des données** : 1 h de CM (support non fourni, mais les TD3 Data Act/DSA, TD4 marché de la donnée et TD8 modèles économiques des jeux vidéo y sont liés ; TD5 à TD7 non couverts, aucun document sur elearn)
 
 ---
 
