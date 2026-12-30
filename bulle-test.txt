@@ -1,0 +1,2 @@
+Test de connexion de Bulle (Muse) via le connecteur direct GitHub netameow, le 2026-12-30.
+Ce fichier peut etre supprime.
